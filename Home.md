@@ -1,1 +1,1 @@
-Welcome to the front wiki!
+Welcome to the wiki of the Front app of Soog. 
